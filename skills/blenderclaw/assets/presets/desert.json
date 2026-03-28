@@ -1,0 +1,42 @@
+{
+  "scene_id": "desert-outpost",
+  "style": {
+    "aesthetic": "low-poly",
+    "mood": "harsh",
+    "palette": "sandy yellows, sun-bleached whites"
+  },
+  "world": {
+    "units": "meters",
+    "up_axis": "Z",
+    "bounds": { "x": [-12, 12], "y": [-12, 12], "z": [0, 6] }
+  },
+  "objects": [
+    { "id": "ground", "name": "Desert Floor", "type": "floor", "method": "procedural", "position": [0, 0, 0], "rotation": [0, 0, 0], "scale": [24, 24, 0.05], "parent": null, "materials": ["sand"], "constraints": [], "poly_budget": 4, "notes": "Sandy yellow plane" },
+    { "id": "building_main", "name": "Outpost Building", "type": "structural", "method": "procedural", "position": [0, 0, 1.5], "rotation": [0, 0, 0], "scale": [4, 3, 3], "parent": null, "materials": ["sun_bleached_clay"], "constraints": ["ground_contact"], "poly_budget": 100, "notes": "Simple cube building with flat roof. Clay/adobe material." },
+    { "id": "door", "name": "Door Opening", "type": "structural", "method": "procedural", "position": [0, -1.5, 1], "rotation": [0, 0, 0], "scale": [0.8, 0.1, 2], "parent": "building_main", "materials": ["dark_wood"], "constraints": [], "poly_budget": 12, "notes": "Rectangular door opening in south face of building" },
+    { "id": "watchtower", "name": "Watchtower", "type": "structural", "method": "procedural", "position": [6, 4, 0], "rotation": [0, 0, 0], "scale": [1, 1, 1], "parent": null, "materials": ["sun_bleached_clay", "dark_wood"], "constraints": ["ground_contact"], "poly_budget": 150, "notes": "Tall narrow tower: 1.5m square base, 5m tall, with a wider platform on top" },
+    { "id": "crate_1", "name": "Supply Crate", "type": "prop", "method": "procedural", "position": [-3, -2, 0], "rotation": [0, 0, 0.1], "scale": [0.7, 0.7, 0.7], "parent": null, "materials": ["weathered_wood"], "constraints": ["ground_contact"], "poly_budget": 12, "notes": "Simple wooden crate" },
+    { "id": "crate_2", "name": "Supply Crate 2", "type": "prop", "method": "procedural", "position": [-3.5, -1.5, 0], "rotation": [0, 0, -0.15], "scale": [0.5, 0.5, 0.5], "parent": null, "materials": ["weathered_wood"], "constraints": ["ground_contact"], "poly_budget": 12, "notes": "Smaller crate" },
+    { "id": "barrel", "name": "Water Barrel", "type": "prop", "method": "procedural", "position": [2, -2, 0], "rotation": [0, 0, 0], "scale": [1, 1, 1], "parent": null, "materials": ["aged_wood", "rusty_metal"], "constraints": ["ground_contact"], "poly_budget": 30, "notes": "Barrel with metal bands" },
+    { "id": "fence_1", "name": "Fence Section", "type": "structural", "method": "procedural", "position": [-5, -4, 0.4], "rotation": [0, 0, 0], "scale": [3, 0.05, 0.8], "parent": null, "materials": ["weathered_wood"], "constraints": ["ground_contact"], "poly_budget": 20, "notes": "Simple fence: horizontal planks on vertical posts" },
+    { "id": "rock_1", "name": "Desert Rock", "type": "nature", "method": "procedural", "position": [8, -5, 0], "rotation": [0.1, 0, 0.4], "scale": [2, 1.5, 1], "parent": null, "materials": ["sandstone"], "constraints": ["ground_contact"], "poly_budget": 20, "notes": "Ico sphere deformed for rocky shape" },
+    { "id": "rock_2", "name": "Small Rock", "type": "nature", "method": "procedural", "position": [-7, 3, 0], "rotation": [0.2, 0.1, 0.6], "scale": [0.8, 0.6, 0.5], "parent": null, "materials": ["sandstone"], "constraints": ["ground_contact"], "poly_budget": 15, "notes": "Smaller rock" }
+  ],
+  "lighting": {
+    "mood": "natural",
+    "time": "midday",
+    "key_direction": "overhead",
+    "ambient": "high",
+    "extras": ["heat_haze"]
+  },
+  "camera": {
+    "type": "exterior_wide",
+    "focal_length": 35,
+    "target": [0, 0, 2]
+  },
+  "meta": {
+    "total_poly_budget": 15000,
+    "texture_resolution": 1024,
+    "description": "A desert outpost under harsh midday sun with clay buildings, a watchtower, supply crates, and scattered rocks"
+  }
+}

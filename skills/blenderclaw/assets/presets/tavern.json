@@ -1,0 +1,44 @@
+{
+  "scene_id": "medieval-tavern",
+  "style": {
+    "aesthetic": "low-poly",
+    "mood": "cozy",
+    "palette": "warm earth tones"
+  },
+  "world": {
+    "units": "meters",
+    "up_axis": "Z",
+    "bounds": { "x": [-6, 6], "y": [-6, 6], "z": [0, 4] }
+  },
+  "objects": [
+    { "id": "floor", "name": "Tavern Floor", "type": "floor", "method": "procedural", "position": [0, 0, 0], "rotation": [0, 0, 0], "scale": [12, 12, 0.1], "parent": null, "materials": ["dark_wood_planks"], "constraints": [], "poly_budget": 4, "notes": "Plane with wood material" },
+    { "id": "ceiling", "name": "Ceiling", "type": "ceiling", "method": "procedural", "position": [0, 0, 3.5], "rotation": [0, 0, 0], "scale": [12, 12, 0.1], "parent": null, "materials": ["dark_wood"], "constraints": [], "poly_budget": 4, "notes": "Plane at ceiling height" },
+    { "id": "wall_north", "name": "North Wall", "type": "wall", "method": "procedural", "position": [0, 6, 1.75], "rotation": [0, 0, 0], "scale": [12, 0.3, 3.5], "parent": null, "materials": ["rough_stone"], "constraints": [], "poly_budget": 8, "notes": "Stone wall" },
+    { "id": "wall_south", "name": "South Wall", "type": "wall", "method": "procedural", "position": [0, -6, 1.75], "rotation": [0, 0, 0], "scale": [12, 0.3, 3.5], "parent": null, "materials": ["rough_stone"], "constraints": [], "poly_budget": 8, "notes": "Stone wall with door opening" },
+    { "id": "wall_east", "name": "East Wall", "type": "wall", "method": "procedural", "position": [6, 0, 1.75], "rotation": [0, 0, 0], "scale": [0.3, 12, 3.5], "parent": null, "materials": ["rough_stone"], "constraints": [], "poly_budget": 8, "notes": "Stone wall with window" },
+    { "id": "wall_west", "name": "West Wall", "type": "wall", "method": "procedural", "position": [-6, 0, 1.75], "rotation": [0, 0, 0], "scale": [0.3, 12, 3.5], "parent": null, "materials": ["rough_stone"], "constraints": [], "poly_budget": 8, "notes": "Stone wall" },
+    { "id": "table_center", "name": "Center Table", "type": "furniture", "method": "procedural", "position": [0, 0, 0], "rotation": [0, 0, 0], "scale": [1, 1, 1], "parent": null, "materials": ["aged_wood"], "constraints": ["centered", "ground_contact"], "poly_budget": 100, "notes": "Large rectangular table with 4 legs, 1.5m x 0.8m, height 0.75m" },
+    { "id": "chair_1", "name": "Chair 1", "type": "furniture", "method": "procedural", "position": [0.8, 0, 0], "rotation": [0, 0, 1.5708], "scale": [1, 1, 1], "parent": null, "materials": ["aged_wood"], "constraints": ["ground_contact"], "poly_budget": 60, "notes": "Simple chair with back" },
+    { "id": "chair_2", "name": "Chair 2", "type": "furniture", "method": "procedural", "position": [-0.8, 0, 0], "rotation": [0, 0, -1.5708], "scale": [1, 1, 1], "parent": null, "materials": ["aged_wood"], "constraints": ["ground_contact"], "poly_budget": 60, "notes": "Simple chair with back" },
+    { "id": "fireplace", "name": "Stone Fireplace", "type": "structural", "method": "procedural", "position": [5.5, 0, 0], "rotation": [0, 0, -1.5708], "scale": [1, 1, 1], "parent": null, "materials": ["rough_stone", "soot_black"], "constraints": ["wall_aligned"], "poly_budget": 200, "notes": "Large stone fireplace with arched opening and mantle. 2m wide, 2.5m tall, 0.6m deep." },
+    { "id": "barrel_1", "name": "Barrel", "type": "prop", "method": "procedural", "position": [-4, 4, 0], "rotation": [0, 0, 0.3], "scale": [1, 1, 1], "parent": null, "materials": ["aged_wood", "rusty_metal"], "constraints": ["ground_contact"], "poly_budget": 30, "notes": "Wooden barrel with metal bands, radius 0.3m, height 0.8m" },
+    { "id": "barrel_2", "name": "Barrel 2", "type": "prop", "method": "procedural", "position": [-4.5, 3.2, 0], "rotation": [0, 0, -0.2], "scale": [1, 1, 1], "parent": null, "materials": ["aged_wood", "rusty_metal"], "constraints": ["ground_contact"], "poly_budget": 30, "notes": "Wooden barrel" }
+  ],
+  "lighting": {
+    "mood": "warm",
+    "time": "evening",
+    "key_direction": "fireplace",
+    "ambient": "low",
+    "extras": ["candles", "firelight"]
+  },
+  "camera": {
+    "type": "interior_overview",
+    "focal_length": 28,
+    "target": [0, 0, 1.2]
+  },
+  "meta": {
+    "total_poly_budget": 15000,
+    "texture_resolution": 1024,
+    "description": "A cozy low-poly medieval tavern with warm evening lighting, stone walls, wooden furniture, and a crackling fireplace"
+  }
+}

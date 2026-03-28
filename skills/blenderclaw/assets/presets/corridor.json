@@ -1,0 +1,41 @@
+{
+  "scene_id": "scifi-corridor",
+  "style": {
+    "aesthetic": "low-poly",
+    "mood": "industrial",
+    "palette": "cool metallics with neon accents"
+  },
+  "world": {
+    "units": "meters",
+    "up_axis": "Z",
+    "bounds": { "x": [-2, 2], "y": [-8, 8], "z": [0, 3.5] }
+  },
+  "objects": [
+    { "id": "floor", "name": "Corridor Floor", "type": "floor", "method": "procedural", "position": [0, 0, 0], "rotation": [0, 0, 0], "scale": [4, 16, 0.05], "parent": null, "materials": ["dark_metal_grate"], "constraints": [], "poly_budget": 4, "notes": "Metal grate floor" },
+    { "id": "ceiling", "name": "Ceiling", "type": "ceiling", "method": "procedural", "position": [0, 0, 3], "rotation": [0, 0, 0], "scale": [4, 16, 0.05], "parent": null, "materials": ["gunmetal"], "constraints": [], "poly_budget": 4, "notes": "Metal ceiling panels" },
+    { "id": "wall_left", "name": "Left Wall", "type": "wall", "method": "procedural", "position": [-2, 0, 1.5], "rotation": [0, 0, 0], "scale": [0.2, 16, 3], "parent": null, "materials": ["brushed_steel"], "constraints": [], "poly_budget": 8, "notes": "Metal wall panels" },
+    { "id": "wall_right", "name": "Right Wall", "type": "wall", "method": "procedural", "position": [2, 0, 1.5], "rotation": [0, 0, 0], "scale": [0.2, 16, 3], "parent": null, "materials": ["brushed_steel"], "constraints": [], "poly_budget": 8, "notes": "Metal wall panels" },
+    { "id": "pipe_1", "name": "Ceiling Pipe", "type": "prop", "method": "procedural", "position": [1.2, 0, 2.8], "rotation": [1.5708, 0, 0], "scale": [1, 1, 1], "parent": null, "materials": ["rusty_metal"], "constraints": [], "poly_budget": 20, "notes": "Long cylinder pipe running along ceiling, radius 0.08m, length 16m" },
+    { "id": "pipe_2", "name": "Wall Pipe", "type": "prop", "method": "procedural", "position": [-1.7, 0, 1.0], "rotation": [1.5708, 0, 0], "scale": [1, 1, 1], "parent": null, "materials": ["rusty_metal"], "constraints": [], "poly_budget": 20, "notes": "Pipe running along wall, radius 0.06m" },
+    { "id": "crate_1", "name": "Cargo Crate", "type": "prop", "method": "procedural", "position": [1.2, -3, 0], "rotation": [0, 0, 0.15], "scale": [0.8, 0.8, 0.8], "parent": null, "materials": ["dark_metal"], "constraints": ["ground_contact"], "poly_budget": 12, "notes": "Simple cube crate with beveled edges" },
+    { "id": "crate_2", "name": "Cargo Crate 2", "type": "prop", "method": "procedural", "position": [1.0, -2.2, 0], "rotation": [0, 0, -0.1], "scale": [0.6, 0.6, 0.6], "parent": null, "materials": ["dark_metal"], "constraints": ["ground_contact"], "poly_budget": 12, "notes": "Smaller crate stacked area" },
+    { "id": "door_frame", "name": "Blast Door Frame", "type": "structural", "method": "procedural", "position": [0, 6, 1.4], "rotation": [0, 0, 0], "scale": [1, 1, 1], "parent": null, "materials": ["heavy_steel"], "constraints": [], "poly_budget": 50, "notes": "Heavy blast door frame, 1.8m wide, 2.8m tall. Thick beveled frame." }
+  ],
+  "lighting": {
+    "mood": "neon",
+    "time": "night",
+    "key_direction": "overhead",
+    "ambient": "low",
+    "extras": ["neon_strips", "warning_lights"]
+  },
+  "camera": {
+    "type": "interior_overview",
+    "focal_length": 24,
+    "target": [0, 0, 1.5]
+  },
+  "meta": {
+    "total_poly_budget": 10000,
+    "texture_resolution": 1024,
+    "description": "A sci-fi corridor with metal walls, neon lighting, cargo crates, and exposed pipes"
+  }
+}

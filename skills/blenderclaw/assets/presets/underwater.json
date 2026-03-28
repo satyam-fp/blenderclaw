@@ -1,0 +1,43 @@
+{
+  "scene_id": "underwater-temple",
+  "style": {
+    "aesthetic": "low-poly",
+    "mood": "mysterious",
+    "palette": "deep blues, teals, bioluminescent accents"
+  },
+  "world": {
+    "units": "meters",
+    "up_axis": "Z",
+    "bounds": { "x": [-10, 10], "y": [-10, 10], "z": [-1, 8] }
+  },
+  "objects": [
+    { "id": "seabed", "name": "Ocean Floor", "type": "floor", "method": "procedural", "position": [0, 0, 0], "rotation": [0, 0, 0], "scale": [20, 20, 0.1], "parent": null, "materials": ["sandy_seabed"], "constraints": [], "poly_budget": 4, "notes": "Sandy ocean floor, slightly blue-tinted" },
+    { "id": "temple_base", "name": "Temple Platform", "type": "structural", "method": "procedural", "position": [0, 0, 0.3], "rotation": [0, 0, 0], "scale": [8, 8, 0.6], "parent": null, "materials": ["ancient_stone_aqua"], "constraints": ["ground_contact"], "poly_budget": 20, "notes": "Raised stone platform, slightly mossy/corroded" },
+    { "id": "pillar_1", "name": "Temple Pillar 1", "type": "structural", "method": "procedural", "position": [-2.5, -2.5, 0.6], "rotation": [0, 0, 0], "scale": [1, 1, 1], "parent": null, "materials": ["ancient_stone_aqua"], "constraints": [], "poly_budget": 30, "notes": "Cylinder pillar, 0.3m radius, 4m tall, slight tilt for age" },
+    { "id": "pillar_2", "name": "Temple Pillar 2", "type": "structural", "method": "procedural", "position": [2.5, -2.5, 0.6], "rotation": [0, 0, 0], "scale": [1, 1, 1], "parent": null, "materials": ["ancient_stone_aqua"], "constraints": [], "poly_budget": 30, "notes": "Matching pillar" },
+    { "id": "pillar_3", "name": "Temple Pillar 3", "type": "structural", "method": "procedural", "position": [-2.5, 2.5, 0.6], "rotation": [0.05, 0, 0], "scale": [1, 1, 1], "parent": null, "materials": ["ancient_stone_aqua"], "constraints": [], "poly_budget": 30, "notes": "Slightly tilted for ancient ruin feel" },
+    { "id": "pillar_4", "name": "Broken Pillar", "type": "structural", "method": "procedural", "position": [2.5, 2.5, 0.6], "rotation": [0.1, 0.05, 0], "scale": [1, 1, 0.6], "parent": null, "materials": ["ancient_stone_aqua"], "constraints": [], "poly_budget": 25, "notes": "Broken shorter pillar, only 60% height" },
+    { "id": "altar", "name": "Central Altar", "type": "structural", "method": "procedural", "position": [0, 0, 0.6], "rotation": [0, 0, 0], "scale": [1, 1, 1], "parent": null, "materials": ["ancient_stone_aqua", "glowing_crystal"], "constraints": [], "poly_budget": 80, "notes": "Stone altar: rectangular base with a glowing crystal on top. Crystal uses emission material." },
+    { "id": "coral_1", "name": "Coral Formation", "type": "nature", "method": "procedural", "position": [5, -3, 0], "rotation": [0, 0, 0.2], "scale": [1.5, 1, 1.2], "parent": null, "materials": ["coral_pink"], "constraints": ["ground_contact"], "poly_budget": 40, "notes": "Branching coral: multiple cylinders at angles from a base" },
+    { "id": "coral_2", "name": "Tube Coral", "type": "nature", "method": "procedural", "position": [-4, 5, 0], "rotation": [0, 0, 0], "scale": [1, 1, 1], "parent": null, "materials": ["coral_blue_glow"], "constraints": ["ground_contact"], "poly_budget": 30, "notes": "Vertical tubes with glowing tips, emission material on tips" },
+    { "id": "jellyfish", "name": "Jellyfish", "type": "nature", "method": "procedural", "position": [2, -1, 5], "rotation": [0, 0, 0], "scale": [1, 1, 1], "parent": null, "materials": ["jellyfish_glow"], "constraints": [], "poly_budget": 40, "notes": "Half ico sphere for bell + cylinder tentacles hanging down. Transparent emission material." },
+    { "id": "seaweed_1", "name": "Seaweed Cluster", "type": "nature", "method": "procedural", "position": [-6, -2, 0], "rotation": [0, 0, 0], "scale": [1, 1, 1], "parent": null, "materials": ["seaweed_green"], "constraints": ["ground_contact"], "poly_budget": 20, "notes": "Several thin planes with wavy displacement" }
+  ],
+  "lighting": {
+    "mood": "magical",
+    "time": "night",
+    "key_direction": "above_filtered",
+    "ambient": "low",
+    "extras": ["bioluminescent_glow", "caustics_hint", "altar_glow"]
+  },
+  "camera": {
+    "type": "interior_overview",
+    "focal_length": 24,
+    "target": [0, 0, 2]
+  },
+  "meta": {
+    "total_poly_budget": 20000,
+    "texture_resolution": 1024,
+    "description": "A mysterious underwater temple with ancient stone pillars, a glowing crystal altar, bioluminescent coral, and jellyfish floating above"
+  }
+}
